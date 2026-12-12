@@ -100,3 +100,45 @@ a:hover { border-bottom-style: solid; }
 }
 
 .systems div + div { border-top: 1px dashed var(--line); }
+
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: #ffffff05;
+  backdrop-filter: blur(6px);
+  transition: background 0.3s;
+}
+
+.btn:hover { background: #7fd1c41a; }
+
+.note { color: var(--dim); font-size: 0.8rem; margin: -0.75rem 0 1.5rem; }
+
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.cards li {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ffffff05;
+  backdrop-filter: blur(6px);
+  transition: border-color 0.3s;
+}
+
+.cards li:hover { border-color: var(--accent); }
+
+.cards img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.cards span { display: block; padding: 0.6rem 0.9rem; }
